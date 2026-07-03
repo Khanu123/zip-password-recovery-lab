@@ -1,15 +1,49 @@
-Zip Password Cracker
-This Python script is a basic implementation of a ZIP file password cracker. It utilizes the zipfile module to attempt extracting the contents of a specified ZIP file ('test.zip') using passwords provided in a password list file ('passlist.txt'). The script iterates through the lines of the password list, trying each password until the correct one is found. If the password is correct, it prints the successful password to the console.
+# ZIP Password Recovery Lab
 
-Usage
-Ensure you have Python installed on your system.
-Clone this repository to your local machine.
-Place the target ZIP file in the same directory as the script and name it 'test.zip'.
-Create a password list file named 'passlist.txt' containing potential passwords, each on a separate line.
-Run the script using the command python script.py.
-Note: It's crucial to use this script responsibly and only on files for which you have explicit permission to perform password recovery.
+A Python educational project that demonstrates dictionary-based ZIP password recovery in a controlled, authorized lab setting.
 
-Disclaimer
-This script is meant for educational purposes and ethical use only. Unauthorized use for cracking passwords without proper consent is strictly prohibited. The author assumes no responsibility for any misuse or illegal activities conducted with this script.
+## Overview
 
-Please adhere to ethical and legal standards when using this script, and respect the privacy and security of others.
+This project uses Python's `zipfile` module to test candidate passwords against a local ZIP archive. It is intended for learning how password recovery works and why strong passwords matter.
+
+## Ethical Use
+
+Use this only on ZIP files you own or have explicit written permission to test. Do not use this tool against other people's files or systems.
+
+## Skills Demonstrated
+
+- Python file handling
+- Working with compressed archives
+- Iterating over wordlists
+- Exception handling
+- Security ethics and responsible tooling
+
+## How It Works
+
+1. Load a test ZIP file.
+2. Read candidate passwords from a wordlist.
+3. Attempt extraction with each candidate.
+4. Stop when the correct password is found.
+
+## How to Run
+
+```bash
+python main.py
+```
+
+Expected local lab files:
+
+```text
+test.zip
+passlist.txt
+```
+
+## Defensive Takeaways
+
+- Short or common passwords are easy to guess.
+- Password-protected archives should use long, unique passphrases.
+- Security tools should always include clear authorization boundaries.
+
+## Portfolio Note
+
+This is best presented as an educational password-security lab, not as an attack tool.
