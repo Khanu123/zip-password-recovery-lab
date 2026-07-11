@@ -28,7 +28,7 @@ Use this only on ZIP files you own or have explicit written permission to test. 
 ## How to Run
 
 ```bash
-python main.py
+python main.py --zip test.zip --wordlist passlist.txt
 ```
 
 Expected local lab files:
@@ -64,6 +64,18 @@ This is best presented as an educational password-security lab, not as an attack
 - Avoid including large real-world wordlists.
 - Add notes explaining why long unique passphrases are safer.
 - Add timing output to show how password length and complexity affect guessing.
+
+## Current Code Improvements
+
+- Added command-line options for ZIP path, wordlist path, and extraction directory.
+- Replaced broad exception handling with specific ZIP/password failure handling.
+- Added a small test for wordlist loading.
+
+## Testing
+
+```bash
+python -m unittest discover -v
+```
 
 ## Interview Talking Points
 
