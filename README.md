@@ -44,15 +44,10 @@ passlist.txt
 - Password-protected archives should use long, unique passphrases.
 - Security tools should always include clear authorization boundaries.
 
-## Portfolio Note
-
-This is best presented as an educational password-security lab, not as an attack tool.
-
-## Employer Review
+## At a glance
 
 | Area | Evidence |
 | --- | --- |
-| Role relevance | Password Security / Security Awareness / Python Fundamentals |
 | Main security lesson | Weak archive passwords can be guessed quickly with common wordlists |
 | Defensive value | Demonstrates file handling, wordlist iteration, exception handling, and ethical boundaries |
 | Safe scope | Local lab files only; never use against files without explicit permission |
@@ -76,9 +71,3 @@ This is best presented as an educational password-security lab, not as an attack
 ```bash
 python -m unittest discover -v
 ```
-
-## Interview Talking Points
-
-- Why dictionary attacks work against weak passwords.
-- Why password recovery tools require strict authorization.
-- How this project led into stronger defensive projects around IAM and security hygiene.
