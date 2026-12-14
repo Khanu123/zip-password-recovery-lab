@@ -1,6 +1,9 @@
 # ZIP Password Recovery Lab
 
-A Python educational project that demonstrates dictionary-based ZIP password recovery in a controlled, authorized lab setting.
+[![CI](https://github.com/Khanu123/zip-password-recovery-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/zip-password-recovery-lab/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+Dictionary-based ZIP password recovery in Python, for authorised lab use, showing why weak archive passwords fail.
 
 ## Overview
 
@@ -43,14 +46,6 @@ passlist.txt
 - Short or common passwords are easy to guess.
 - Password-protected archives should use long, unique passphrases.
 - Security tools should always include clear authorization boundaries.
-
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Main security lesson | Weak archive passwords can be guessed quickly with common wordlists |
-| Defensive value | Demonstrates file handling, wordlist iteration, exception handling, and ethical boundaries |
-| Safe scope | Local lab files only; never use against files without explicit permission |
 
 ## Professional Reframe
 
